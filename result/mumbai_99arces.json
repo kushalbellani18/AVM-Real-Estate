@@ -1,0 +1,908 @@
+[
+  {
+    "project": "Raheja Modern Vivarea  Mahalaxmi, Mumbai",
+    "location": "Mahalaxmi, Mumbai",
+    "developer": "K Raheja Corp",
+    "apartments": [
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1669 - 2364 sq.ft.(155.06 - 219.62 sqm)",
+        "price_inr": "₹ 12.52 - 17.73 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1669 - 2364 sq.ft.(155.06 - 219.62 sqm)",
+        "price_inr": "₹ 12.52 - 17.73 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1669 - 2364 sq.ft.(155.06 - 219.62 sqm)",
+        "price_inr": "₹ 12.52 - 17.73 Cr"
+      }
+    ],
+    "nearby": {
+      "Mahalaxmi Railway Station": "700 Mtr",
+      "Wockhardt Hospitals": "1.2 Km",
+      "Mahalaxmi Sports Stadium": "1.7 Km",
+      "Eastern Express Highway": "2.1 Km",
+      "Phoenix Palladium Mall": "2.2 Km",
+      "ITC Grand Central": "2.8 Km",
+      "Aditya Birla World Academy": "3.1 Km",
+      "Marine drive beach": "6.1 Km",
+      "University of Mumbai": "6.6 Km",
+      "TCS": "7.1 Km",
+      "US Club Golf Course": "12 Km",
+      "CSM International Airport": "16 Km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "44",
+      "Units": "266",
+      "Total Project Area": "3.11 acres (12.6K sq.m.)"
+    },
+    "amenities": []
+  },
+  {
+    "project": "Godrej The Trees  Vikhroli East, Mumbai",
+    "location": "Vikhroli East, Mumbai",
+    "developer": "Godrej Properties Limited",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "646 - 961 sq.ft.(60.02 - 89.28 sqm)",
+        "price_inr": "₹ 2.83 - 5.77 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "646 - 961 sq.ft.(60.02 - 89.28 sqm)",
+        "price_inr": "₹ 2.83 - 5.77 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "646 - 961 sq.ft.(60.02 - 89.28 sqm)",
+        "price_inr": "₹ 2.83 - 5.77 Cr"
+      }
+    ],
+    "nearby": {
+      "Kotak ATM": "400m",
+      "The Taj": "650m",
+      "Vikhroli Railway Station": "750m",
+      "Shree Sai Baba Mandir": "2.2km",
+      "ICICI Bank - Ghatkopar": "3.1km",
+      "Federal Bank": "3.2km",
+      "Ghatkopar Metro Station": "3.2km",
+      "Eastern Express Highway": "3.2km",
+      "Shri Arihant Co-Op Bank": "3.4km",
+      "Ghatkopar Railway Station": "3.5km",
+      "Union Bank of India": "3.5km",
+      "Highway Automobiles Bharat Petroleum": "3.6km",
+      "Sarvodaya Hospital": "3.8km",
+      "Parakh Hospital": "4.0km",
+      "Rajawadi Hospital": "4.6km"
+    },
+    "project_detail": {
+      "Towers": "20",
+      "Floors": "18",
+      "Units": "865",
+      "Total Project Area": "34 acres (137.6K sq.m.)",
+      "Open Area": "60 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Lodha Divino  Matunga, Mumbai",
+    "location": "Matunga, Mumbai",
+    "developer": "Lodha Developers Limited",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "714 - 820 sq.ft.(66.33 - 76.18 sqm)",
+        "price_inr": "₹ 3.37 - 3.87 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "714 - 820 sq.ft.(66.33 - 76.18 sqm)",
+        "price_inr": "₹ 3.37 - 3.87 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "714 - 820 sq.ft.(66.33 - 76.18 sqm)",
+        "price_inr": "₹ 3.37 - 3.87 Cr"
+      }
+    ],
+    "nearby": {
+      "Eastern Express Highway": "450 Mtr",
+      "Lion Tarachand Bapa Hospital": "1 Km",
+      "MTN/Mumbai Matunga Station": "1.1 Km",
+      "Sion Mumbai Public School": "1.3 Km",
+      "Sion Metro Station": "1.5 Km",
+      "ICFAI University": "3.2 Km",
+      "Bharat Ratna Rajiv Gandhi Stadium": "3.4 Km",
+      "Dadar Chowpatty": "3.8 Km",
+      "The Executive Centre": "5.1 Km",
+      "ITC Grand Central": "5.4 Km",
+      "The Bombay Presidency Golf Club": "6.8 Km",
+      "Cubic Mall": "6.9 Km",
+      "Chhatrapati Shivaji Maharaj Airport": "8.5 Km",
+      "Water Kingdom": "10.5 Km"
+    },
+    "project_detail": {
+      "Towers": "5",
+      "Floors": "38",
+      "Units": "425",
+      "Total Project Area": "10 acres (40.5K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Godrej Bliss  Kandivali East, Mumbai",
+    "location": "Kandivali East, Mumbai",
+    "developer": "Godrej Properties Limited",
+    "apartments": [
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "405 - 413 sq.ft.(37.63 - 38.37 sqm)",
+        "price_inr": "₹ 1.03 Cr"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "405 - 413 sq.ft.(37.63 - 38.37 sqm)",
+        "price_inr": "₹ 1.03 Cr"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "405 - 413 sq.ft.(37.63 - 38.37 sqm)",
+        "price_inr": "₹ 1.03 Cr"
+      }
+    ],
+    "nearby": {
+      "Apex Hospital": "1.1 km",
+      "St.Sebastians English School": "1.4 km",
+      "Western Express Highway": "2.2 km",
+      "Growel's 101 Mall": "2.4 km",
+      "Co Office Space": "3.2 km",
+      "Akurli Metro Station": "3.6 km",
+      "The Westin Mumbai Hotel": "3.8 km",
+      "Borivali Railway Station": "6.5 km",
+      "Chhatrapati Shivaji Maharaj Airport": "14.1 km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "39",
+      "Units": "491",
+      "Total Project Area": "0.89 acres (3.6K sq.m.)",
+      "Open Area": "70 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Terrace Garden",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Godrej Five Gardens  Matunga, Mumbai",
+    "location": "Matunga, Mumbai",
+    "developer": "Godrej Properties Limited",
+    "apartments": [
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1040 - 1496 sq.ft.(96.62 - 138.98 sqm)",
+        "price_inr": "₹ 10.25 - 11 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1040 - 1496 sq.ft.(96.62 - 138.98 sqm)",
+        "price_inr": "₹ 10.25 - 11 Cr"
+      }
+    ],
+    "nearby": {
+      "Don Bosco High School": "1.0 km",
+      "Institute of Chemical Technology": "1.2 km",
+      "Eastern Express Highway": "1.4 km",
+      "Star Mall": "1.9 km",
+      "Galaxy Multispecialty Hospital": "2.1 km",
+      "Dadar East Metro Station": "2.3 km",
+      "Dadar Railway Station": "2.6 km",
+      "ITC Grand Hotel": "3.6 km",
+      "The Empire Business Centre": "5.2 km",
+      "The Bombay Golf Club": "8.1 km",
+      "Shivaji Maharaj International Airport": "10.2 km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "39",
+      "Units": "102",
+      "Total Project Area": "1.39 acres (5.6K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "L&T Island Cove  Mahim West, Mumbai",
+    "location": "Mahim West, Mumbai",
+    "developer": null,
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "734 - 881 sq.ft.(68.19 - 81.85 sqm)",
+        "price_inr": "₹ 3.2 - 3.59 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "734 - 881 sq.ft.(68.19 - 81.85 sqm)",
+        "price_inr": "₹ 3.2 - 3.59 Cr"
+      }
+    ],
+    "nearby": {
+      "Mahim Beach": "550 m",
+      "Fortis S L Raheja Hospital": "0.9 Km",
+      "Bombay Scottish School": "1.2 Km",
+      "Western Express Hwy": "1.4 Km",
+      "Jio World Drive Mall": "2.9 Km",
+      "Taj Lands End, Mumbai": "4.4 Km",
+      "The Empire Business Centre": "6.5 Km",
+      "Chhatrapati Shivaji Maharaj Int. Airport": "7.4 Km",
+      "The Bombay Presidency Golf Club": "9.2 Km",
+      "Dome SVP Stadium": "10.6 Km",
+      "Xavier Institute of Engineering": "0.4 Km"
+    },
+    "project_detail": {
+      "Towers": "4",
+      "Floors": "34",
+      "Units": "843",
+      "Total Project Area": "8.16 acres (33.0K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "L&T The Gateway  Sewri, Mumbai",
+    "location": "Sewri, Mumbai",
+    "developer": "Larsen and Toubro - Realty Division",
+    "apartments": [
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1258 - 1445 sq.ft.(116.87 - 134.24 sqm)",
+        "price_inr": "₹ 4.96 - 5.69 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1258 - 1445 sq.ft.(116.87 - 134.24 sqm)",
+        "price_inr": "₹ 4.96 - 5.69 Cr"
+      }
+    ],
+    "nearby": {
+      "Bara Devi Municipal School": "1.2 Km",
+      "Ambedkar Nagar Metro Station": "1.5 Km",
+      "King Edward Memorial Hospital": "1.9 Km",
+      "ITC Grand Central Hotel": "2.3 Km",
+      "Palai Commercial Office Complex": "3.5 Km",
+      "Prabhadevi Beach": "5 Km",
+      "Eastern Freeway": "5.3 Km",
+      "Phoenix Palladium Mall": "5.7 Km",
+      "Mumbai Central Railway Station": "6.2 Km",
+      "Sardar Vallabhbhai Patel Stadium": "6.8 Km",
+      "Yashwantrao Chavhan Open University": "7.3 Km",
+      "The Bombay Presidency Golf Club": "10.2 Km",
+      "Chhatrapati Shivaji Maharaj Airport": "12.9 Km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "62",
+      "Units": "314",
+      "Total Project Area": "2.17 acres (8.8K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Rustomjee 180 Bayview  Matunga West, Mumbai",
+    "location": "Matunga West, Mumbai",
+    "developer": "Rustomjee Builders",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "824 - 829 sq.ft.(76.55 - 77.02 sqm)",
+        "price_inr": "₹ 4.28 - 4.31 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "824 - 829 sq.ft.(76.55 - 77.02 sqm)",
+        "price_inr": "₹ 4.28 - 4.31 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "824 - 829 sq.ft.(76.55 - 77.02 sqm)",
+        "price_inr": "₹ 4.28 - 4.31 Cr"
+      }
+    ],
+    "nearby": {
+      "Matunga Station": "600 m",
+      "Western Express Highway": "2.5 km",
+      "Kohinoor Square": "1.2 km",
+      "Bastian - At the top": "1.1 km",
+      "Chatrapati Shivaji Maharaj Park": "850 m",
+      "Taj Land’s End": "5.4 km",
+      "Hinduja Hospital": "750 m",
+      "Bombay Scottish School": "850 m",
+      "RA Podar College": "1.6 km",
+      "Upcoming Sitladevi Metro Station": "500 m",
+      "Bandra-Worli Sea link": "6 km",
+      "Matunga Gymkhana": "2.8 Km",
+      "Phoenix Palladium": "6.7 Km",
+      "St. Regis": "5 Km",
+      "The Bombay Canteen": "4.7 Km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "37",
+      "Units": "102",
+      "Total Project Area": "1.5 acres (6.1K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "MICL Aaradhya Avaan  Tardeo, Mumbai",
+    "location": "Tardeo, Mumbai",
+    "developer": "MICL",
+    "apartments": [
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1300 - 1456 sq.ft.(120.77 - 135.27 sqm)",
+        "price_inr": "₹ 9.75 - 10.92 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1300 - 1456 sq.ft.(120.77 - 135.27 sqm)",
+        "price_inr": "₹ 9.75 - 10.92 Cr"
+      },
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1300 - 1456 sq.ft.(120.77 - 135.27 sqm)",
+        "price_inr": "₹ 9.75 - 10.92 Cr"
+      }
+    ],
+    "nearby": {
+      "The Universal School": "400 m",
+      "Jaslok Hospital": "1.9 km",
+      "University of Mumbai": "5.1 km",
+      "Phoenix Palladium": "3.9 km",
+      "Byculla": "2.7 km",
+      "CSM Intl Airport": "17.4 km",
+      "Eastern Exp Hwy": "2.3 km",
+      "Panchshil Plaza": "1.3 km",
+      "Four Seasons": "3.8 km",
+      "Marine Drive Beach": "3.6 km",
+      "Wankhede Stadium": "3.9 km",
+      "Willingdon": "1.6 km",
+      "Go Smaaash": "5.7 km"
+    },
+    "project_detail": {
+      "Towers": "3",
+      "Floors": "61",
+      "Units": "328",
+      "Total Project Area": "0.74 acres (3.0K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Swastik Prabhasa  Ghatkopar, Mumbai",
+    "location": "Ghatkopar, Mumbai",
+    "developer": "Swastik Group Builders and Developers",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "644 - 765 sq.ft.(59.83 - 71.07 sqm)",
+        "price_inr": "₹ 1.71 - 2.03 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "644 - 765 sq.ft.(59.83 - 71.07 sqm)",
+        "price_inr": "₹ 1.71 - 2.03 Cr"
+      }
+    ],
+    "nearby": {},
+    "project_detail": {
+      "Towers": "1",
+      "Floors": "12",
+      "Units": "54",
+      "Total Project Area": "0.313428466 acres (1.3K sq.m.)"
+    },
+    "amenities": [
+      "Gymnasium",
+      "Terrace Garden"
+    ]
+  },
+  {
+    "project": "Paramount By Gala Habitats  Matunga East, Mumbai",
+    "location": "Matunga East, Mumbai",
+    "developer": null,
+    "apartments": [
+      {
+        "bhk": "3 BHK",
+        "carpet_area_sqft": "1245 sq.ft.(115.66 sqm)",
+        "price_inr": "₹ 6.25 Cr"
+      }
+    ],
+    "nearby": {
+      "VedaVyasa Global School": "1.7 Km",
+      "National Highway 48": "2.6 Km",
+      "Dadar Metro Station": "3.4 Km",
+      "Fortis S L Raheja Hospital": "3.4 Km",
+      "Dadar Beach": "4.1 Km",
+      "Peninsula Corporate Park": "5.8 Km",
+      "Phoenix Palladium": "7.1 Km",
+      "Kalina University of Mumbai": "7.3 Km",
+      "Bombay Presidency Golf Club": "7.4 Km",
+      "Dome SVP Stadium": "8.1 Km",
+      "Taj Lands End Hotel": "8.7 Km",
+      "CSM International Airport": "9.3 Km"
+    },
+    "project_detail": {
+      "Towers": "1",
+      "Floors": "15",
+      "Units": "48",
+      "Total Project Area": "0.185 acres (748.67 sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Piramal Mahalaxmi  Mahalaxmi, Mumbai",
+    "location": "Mahalaxmi, Mumbai",
+    "developer": "Piramal Realty",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "739 - 872 sq.ft.(68.66 - 81.01 sqm)",
+        "price_inr": "₹ 4.88 - 7.41 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "739 - 872 sq.ft.(68.66 - 81.01 sqm)",
+        "price_inr": "₹ 4.88 - 7.41 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "739 - 872 sq.ft.(68.66 - 81.01 sqm)",
+        "price_inr": "₹ 4.88 - 7.41 Cr"
+      }
+    ],
+    "nearby": {
+      "Wockhardt Hospital": "1.2 Km",
+      "Mahalaxmi Race Course": "1.5 Km",
+      "Eastern Express Highway": "2.3 Km",
+      "ITC Grand Central": "2.3 Km",
+      "Phoenix Palladium Mall": "2.5 Km",
+      "The Empire Business Centre": "3 Km",
+      "Prabhadevi Beach": "4.3 Km",
+      "St. Xavier's College": "5.9 Km",
+      "Bombay Gymkhana": "6.3 Km",
+      "Wankhede Stadium": "6.8 Km",
+      "US Club Golf Course": "11.9 Km",
+      "CSM International Airport": "15.3 Km",
+      "Dhirubhai Ambani International School": "15.5 Km"
+    },
+    "project_detail": {
+      "Towers": "3",
+      "Floors": "66",
+      "Units": "1055",
+      "Total Project Area": "6.84 acres (27.7K sq.m.)",
+      "Open Area": "70 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Sunteck City Avenue 4  Goregaon West, Mumbai",
+    "location": "Goregaon West, Mumbai",
+    "developer": "Sunteck Realty Limited",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "644 sq.ft.(59.83 sqm)",
+        "price_inr": "Price on Request"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "644 sq.ft.(59.83 sqm)",
+        "price_inr": "Price on Request"
+      }
+    ],
+    "nearby": {
+      "Lokhandwala": "10 min",
+      "Andheri Link Road": "6 min",
+      "Nirlon Business Park": "5 min",
+      "Film City": "20 min",
+      "Powai": "25 min",
+      "BKC": "20 min",
+      "Oberoi International School": "14 min",
+      "VIBGYOR High School": "10 min"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "46",
+      "Units": "674",
+      "Total Project Area": "2.23 acres (9.0K sq.m.)",
+      "Open Area": "60 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Aarambh Ambe Ashirwad  Mulund, Mumbai",
+    "location": "Mulund, Mumbai",
+    "developer": "Aarambh Realty",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "613 - 695 sq.ft.(56.95 - 64.57 sqm)",
+        "price_inr": "₹ 1.66 - 1.88 Cr"
+      }
+    ],
+    "nearby": {
+      "DAV International School": "1.3 Km",
+      "R Mall": "1.6 Km",
+      "Ecstasy Business Park": "2.2 Km",
+      "Fortis Hospital": "2.3 Km",
+      "Mulund Railway Station": "3.2 Km",
+      "National Highway 48": "3.7 Km",
+      "IIT Bombay": "7.7 Km",
+      "Tikuji-Ni-Wadi Metro Station": "9.2 Km",
+      "Meluha The Fern": "9.2 Km",
+      "Golden Swan Country Club": "9.4 Km",
+      "Tikuji-Ni-Wadi": "9.9 Km",
+      "Shivaji Maharaj Intl Airport": "15.0 Km"
+    },
+    "project_detail": {},
+    "amenities": [
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Godrej Nurture  Bhandup, Mumbai",
+    "location": "Bhandup, Mumbai",
+    "developer": "Godrej Properties Limited",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "534 - 824 sq.ft.(49.61 - 76.55 sqm)",
+        "price_inr": "₹ 1.71 - 2.64 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "534 - 824 sq.ft.(49.61 - 76.55 sqm)",
+        "price_inr": "₹ 1.71 - 2.64 Cr"
+      }
+    ],
+    "nearby": {
+      "Sai Indu Tower": "500m",
+      "Navkaar hospitals": "450m",
+      "R Galleria": "1.6km",
+      "Bhandup station": "2.3km",
+      "Saraswati English High School": "2.7km",
+      "Sandip University": "2.9km",
+      "Eastern Express Highway": "4.7 Km",
+      "Dadoji Konddev Stadium, Thane": "6.7 km",
+      "Meluha The Fern": "7.3km",
+      "Aarey JVLR metro": "10.9km",
+      "Golden Swan Country Club": "11km",
+      "Tikuji-ni-Wadi": "11.4km",
+      "CSMI Airport": "12.6 km"
+    },
+    "project_detail": {
+      "Towers": "3",
+      "Floors": "51",
+      "Units": "616",
+      "Total Project Area": "6.5 acres (26.3K sq.m.)",
+      "Open Area": "40 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "Birla Niyaara Phase 2  Worli, Mumbai",
+    "location": "Worli, Mumbai",
+    "developer": "Birla Estates",
+    "apartments": [
+      {
+        "bhk": "4 BHK",
+        "carpet_area_sqft": "3028 - 3231 sq.ft.(281.31 - 300.17 sqm)",
+        "price_inr": "₹ 32.21 - 34.37 Cr"
+      },
+      {
+        "bhk": "4 BHK",
+        "carpet_area_sqft": "3028 - 3231 sq.ft.(281.31 - 300.17 sqm)",
+        "price_inr": "₹ 32.21 - 34.37 Cr"
+      }
+    ],
+    "nearby": {
+      "JBCN International School": "3 Km",
+      "Siddhivinayak Healthcare Pvt. Ltd.": "1.4 Km",
+      "University of Mumbai": "10.7 Km",
+      "Mahim Junction": "4.9 Km",
+      "Mumbai Airport": "12.1 Km",
+      "Phoenix Palladium": "3.7 Km",
+      "Prabhadevi Beach": "2 Km",
+      "Eastern Express Hwy": "2 Km",
+      "Sardar Vallabhbhai Patel Stadium": "4.8 Km",
+      "The Bombay Presidency Golf Club": "12.2 Km",
+      "Peninsula Corporate Park": "2.3 Km",
+      "Four Seasons Hotel Mumbai": "4.1 Km"
+    },
+    "project_detail": {
+      "Towers": "1",
+      "Floors": "39",
+      "Units": "148",
+      "Total Project Area": "0.46 acres (1.9K sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Lodha New Cuffe Parade  Wadala, Mumbai",
+    "location": "Wadala, Mumbai",
+    "developer": "Lodha Developers Limited",
+    "apartments": [
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "455 - 514 sq.ft.(42.27 - 47.75 sqm)",
+        "price_inr": "₹ 1.59 - 2.57 Cr"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "455 - 514 sq.ft.(42.27 - 47.75 sqm)",
+        "price_inr": "₹ 1.59 - 2.57 Cr"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "455 - 514 sq.ft.(42.27 - 47.75 sqm)",
+        "price_inr": "₹ 1.59 - 2.57 Cr"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "455 - 514 sq.ft.(42.27 - 47.75 sqm)",
+        "price_inr": "₹ 1.59 - 2.57 Cr"
+      }
+    ],
+    "nearby": {
+      "Sion Flyover": "2.6 km",
+      "K.J. Somaiya Hospital & Research Center": "2.4 km",
+      "Sadhana English Primary School": "4 km",
+      "RG Amusmnt Game&Services": "4.2 km",
+      "Ajeenkya DY Patil University": "4.8 km",
+      "Bharat Ratna Rajiv Gandhi Stadium": "5.1 km",
+      "The Bombay Presidency Golf Club": "5.1 km",
+      "Trident Hotel Bandra Kurla": "5.1 km",
+      "Kohinoor Business Park": "8.8 km",
+      "Phoenix Marketcity": "8.8 km",
+      "Bandra Rlwy station": "9.6 km",
+      "Gundavali Metro station": "13.6 km",
+      "Prabhadevi Beach": "10.1 km",
+      "CSM Intl Airport": "10.5 km"
+    },
+    "project_detail": {
+      "Towers": "7",
+      "Floors": "40",
+      "Units": "1345",
+      "Total Project Area": "8.36 acres (33.8K sq.m.)",
+      "Open Area": "40 %"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  },
+  {
+    "project": "Bhoomi Simana  Parel, Mumbai",
+    "location": "Parel, Mumbai",
+    "developer": null,
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "826 - 837 sq.ft.(76.74 - 77.76 sqm)",
+        "price_inr": "₹ 4.96 - 5.02 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "826 - 837 sq.ft.(76.74 - 77.76 sqm)",
+        "price_inr": "₹ 4.96 - 5.02 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "826 - 837 sq.ft.(76.74 - 77.76 sqm)",
+        "price_inr": "₹ 4.96 - 5.02 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "826 - 837 sq.ft.(76.74 - 77.76 sqm)",
+        "price_inr": "₹ 4.96 - 5.02 Cr"
+      }
+    ],
+    "nearby": {
+      "Mint Colony Metro Station": "950 Meters",
+      "JBCN International School": "1.4 Km",
+      "ITC Grand Central Hotel": "1.9 Km",
+      "Eastern Express Highway": "2 Km",
+      "Gleneagles Hospital": "2.2 Km",
+      "Shivaji University": "3.4 Km",
+      "The Empire Business Centre": "3.5 Km",
+      "Phoenix Palladium Mall": "4.2 Km",
+      "Willingdon Sports Club": "4.5 Km",
+      "Mumbai Central Railway Station": "4.8 Km",
+      "Prabhadevi Beach": "5.1 Km",
+      "Sardar Vallabhbhai Patel Stadium": "6 Km",
+      "Chhatrapati Shivaji Maharaj Airport": "14.8 Km"
+    },
+    "project_detail": {
+      "Towers": "3",
+      "Floors": "63",
+      "Units": "543",
+      "Total Project Area": "0.21 acres (849.84 sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "The Jay Krishna  Bhandup West, Mumbai",
+    "location": "Bhandup West, Mumbai",
+    "developer": "Shreegaondevi Enterprises Private Limited",
+    "apartments": [
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "384 - 422 sq.ft.(35.67 - 39.21 sqm)",
+        "price_inr": "₹ 85.54 - 93.98 L"
+      },
+      {
+        "bhk": "1 BHK",
+        "carpet_area_sqft": "384 - 422 sq.ft.(35.67 - 39.21 sqm)",
+        "price_inr": "₹ 85.54 - 93.98 L"
+      }
+    ],
+    "nearby": {
+      "NES Ratnam College of Arts, Sci and Com": "0.65 Km",
+      "Pawar Public School": "1.1 Km",
+      "Bhandup Railway Station": "1.7 Km",
+      "Fortis Hospital Mulund": "2.4 Km",
+      "R Mall": "4.5 Km",
+      "Opal Square IT Park": "5.6 Km",
+      "NH 48": "6.2 Km",
+      "Dadoji Konddev Stadium": "8 Km",
+      "The Westin Mumbai": "9.2 Km",
+      "Aarey JVLR Metro Station": "10 Km",
+      "Chhatrapati Shivaji Maharaj Int. Airport": "11.8 Km",
+      "Golden Swan Country Club": "12.3 Km"
+    },
+    "project_detail": {
+      "Towers": "1",
+      "Floors": "25",
+      "Units": "80",
+      "Total Project Area": "0.44 acres (1.8K sq.m.)"
+    },
+    "amenities": []
+  },
+  {
+    "project": "Neelyog Aarana  Ghatkopar West, Mumbai",
+    "location": "Ghatkopar West, Mumbai",
+    "developer": "Neelyog Builders Pvt Ltd",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "641 - 678 sq.ft.(59.55 - 62.99 sqm)",
+        "price_inr": "₹ 1.88 - 1.99 Cr"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "641 - 678 sq.ft.(59.55 - 62.99 sqm)",
+        "price_inr": "₹ 1.88 - 1.99 Cr"
+      }
+    ],
+    "nearby": {
+      "Ghatkopar Railway Station": "210 m",
+      "Ghatkopar Metro Station": "210 m",
+      "Neelyog Inox Theatre": "1.3 m",
+      "R City Mall": "1.7 km",
+      "Phoenix Marketcity": "4.8 km",
+      "Jolly Gymkhana": "1.5 km",
+      "Supreme Multi Speciality Hospital": "1 km",
+      "Sarvodaya Hospital": "650 m",
+      "Lal Bahadur Shastri Marg": "5.3 km",
+      "Eastern Express Hwy": "3.5 km",
+      "CSMI Airport": "5.3 km",
+      "SCLR Central": "4.7 km",
+      "Jhunjhunwala College": "250 m",
+      "K J Somaiya College": "3.6 km"
+    },
+    "project_detail": {
+      "Towers": "4",
+      "Floors": "14",
+      "Units": "99",
+      "Total Project Area": "0.76 acres (3.1K sq.m.)"
+    },
+    "amenities": [
+      "Gymnasium",
+      "Children'S Play Area"
+    ]
+  },
+  {
+    "project": "7 Mahalaxmi  Mahalaxmi, Mumbai",
+    "location": "Mahalaxmi, Mumbai",
+    "developer": "Runwal Enterprises",
+    "apartments": [
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "784 - 873 sq.ft.(72.84 - 81.1 sqm)",
+        "price_inr": "Price on Request"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "784 - 873 sq.ft.(72.84 - 81.1 sqm)",
+        "price_inr": "Price on Request"
+      },
+      {
+        "bhk": "2 BHK",
+        "carpet_area_sqft": "784 - 873 sq.ft.(72.84 - 81.1 sqm)",
+        "price_inr": "Price on Request"
+      }
+    ],
+    "nearby": {
+      "Eastern Express Highway": "950 M",
+      "Mahalaxmi Station": "1.1 KM",
+      "ITC Grand Central": "1.7 Km",
+      "Wockhardt Hospital": "1.5 Km",
+      "The Palladium": "2.1 Km",
+      "Four Seasons": "2.8 Km",
+      "Atria Mall": "4.1 Km",
+      "Atal Setu": "5.4 km",
+      "Nariman Point": "8.4 Km",
+      "International Airport": "18.0 Km"
+    },
+    "project_detail": {
+      "Towers": "2",
+      "Floors": "70",
+      "Units": "271",
+      "Total Project Area": "0.2 acres (809.37 sq.m.)"
+    },
+    "amenities": [
+      "Swimming Pool",
+      "Gymnasium"
+    ]
+  }
+]
