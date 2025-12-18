@@ -5,6 +5,7 @@ import pickle
 import plotly.graph_objects as go
 import plotly.express as px
 from datetime import datetime
+import os
 
 # Page configuration
 st.set_page_config(
@@ -569,7 +570,9 @@ with st.sidebar:
 # Main Content Area
 
 # Load model
-model, scaler, feature_names = load_model(model_path="/home/bhagya/Desktop/Kushal Bellani/Private/Programming_AI_ML_Project/AVM_RealEstate/model/mumbai_avm_model.pkl")
+current_dir = os.path.dirname(__file__)
+model_path = os.path.join(current_dir, "..", "model", "mumbai_avm_model.pkl")
+model, scaler, feature_names = load_model(model_path=model_path)
 
 if btn:
 	if model is None:
